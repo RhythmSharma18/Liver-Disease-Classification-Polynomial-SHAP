@@ -1,0 +1,7 @@
+,Accuracy,Precision,Recall,F1 Score,MCC
+Extra Trees (ET),93.81,94.04,93.81,93.86,92.3
+Logistic Regression (LR),90.81,90.82,90.81,90.8,88.51
+Random Forest (RF),94.93,95.13,94.93,94.96,93.71
+AdaBoost (Ada),88.93,88.72,88.93,88.65,86.25
+LightGBM (LGBM),98.5,98.5,98.5,98.5,98.13
+SVM,98.31,98.31,98.31,98.31,97.89
